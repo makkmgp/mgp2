@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MGP-2 Makk Guitar Processor — iPhone / iPad / Mac 向けユニバーサルギタープロセッサー。ひとつの購入で iOS・macOS 両方に対応。内蔵ホストですぐ演奏、AUv3 プラグインにも対応。">
+  <title>MGP-2 Makk Guitar Processor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-copy hero-copy--center">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Guitar Processor</p>
+      <h1>
+        <span data-i18n="hero.title">MGP-2</span><br>
+        <span class="sub" data-i18n="hero.subtitle">Makk Guitar Processor</span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero.lead">
+        iPhone・iPad・Mac 向けのモダンなギタープロセッサー。内蔵ホストですぐ演奏でき、AUv3 プラグインとして DAW 制作にも対応。
+      </p>
+      <div class="hero-cta">
+        <a
+          class="app-store-badge-link"
+          id="hero-app-store-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="App Store で入手"
+        >
+          <img
+            id="hero-app-store-badge"
+            src="assets/ja/app-store-badge.svg"
+            alt="App Store からダウンロード"
+            width="180"
+            height="60"
+            loading="eager"
+            decoding="async"
+          >
+        </a>
+        <a class="btn btn-ghost" href="./support/en.html" data-i18n="hero.ctaSupport">サポート</a>
+      </div>
+      <p class="hero-meta" data-i18n="hero.meta">iOS / iPadOS 16+ · macOS 13+ · スタンドアロン & AUv3</p>
+    </div>
+
+    <div class="hero-visual-full">
+      <figure class="media-slot media-slot--hero-full" id="hero-carousel">
+        <div class="hero-carousel__track" id="hero-carousel-track" aria-live="polite"></div>
+        <figcaption class="hero-carousel__meta">
+          <span class="media-slot-title" data-i18n="hero.visualTitle">メインビジュアル</span>
+          <span class="media-slot-hint" data-i18n="hero.visualHint">理想 2400×900px · 21:9 · スタンドアロン UI / DAW 画面</span>
+          <span class="hero-carousel__counter" id="hero-carousel-counter">1 / 1</span>
+        </figcaption>
+        <button type="button" class="hero-carousel__nav hero-carousel__nav--prev" id="hero-carousel-prev" aria-label="Previous slide">‹</button>
+        <button type="button" class="hero-carousel__nav hero-carousel__nav--next" id="hero-carousel-next" aria-label="Next slide">›</button>
+        <div class="hero-carousel__dots" id="hero-carousel-dots" aria-label="Hero slides"></div>
+      </figure>
+    </div>
+  </header>
+
+  <nav class="site-tabs wrap" role="tablist" data-i18n-aria="tabs.aria" aria-label="サイトセクション">
+    <div class="site-tabs__track">
+      <span class="site-tabs__indicator" aria-hidden="true"></span>
+      <div class="site-tabs__main">
+        <button type="button" class="site-tab" role="tab" data-tab="overview" aria-selected="true" aria-controls="panel-overview" id="tab-overview" data-i18n="tabs.overview">概要</button>
+        <button type="button" class="site-tab" role="tab" data-tab="usage" aria-selected="false" aria-controls="panel-usage" id="tab-usage" tabindex="-1" data-i18n="tabs.usage">使い方</button>
+        <!--
+        <button type="button" class="site-tab" role="tab" data-tab="articles" aria-selected="false" aria-controls="panel-articles" id="tab-articles" tabindex="-1" data-i18n="tabs.articles">記事</button>
+        <button type="button" class="site-tab" role="tab" data-tab="developer" aria-selected="false" aria-controls="panel-developer" id="tab-developer" tabindex="-1" data-i18n="tabs.developer">開発者</button>
+        -->
+      </div>
+    </div>
+    <div class="site-tabs__lang" role="group" aria-label="Language">
+      <button type="button" class="lang-btn is-active" data-lang-btn="ja" aria-pressed="true">日本語</button>
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
+    </div>
+  </nav>
+
+  <nav class="site-nav wrap" id="overview-subnav" data-i18n-aria="nav.aria" aria-label="概要セクション">
+    <a href="#topics" data-i18n="nav.topics">トピック</a>
+    <a href="#features" data-i18n="nav.features">主な機能</a>
+    <a href="#chain" data-i18n="nav.chain">シグナルチェーン</a>
+    <a href="#amp" data-i18n="nav.amp">アンプセクション</a>
+    <a href="#tone-match" data-i18n="nav.toneMatch">AI Tone Matching</a>
+    <a href="#standard" data-i18n="nav.standard">FREE と STANDARD</a>
+    <a href="#download" data-i18n="nav.download">入手方法</a>
+  </nav>
+
+  <main>
+    <!-- ── 概要 ── -->
+    <div id="panel-overview" class="tab-panel" data-tab-panel="overview" role="tabpanel" aria-labelledby="tab-overview">
+      <section id="topics" class="section wrap">
+        <h2 data-i18n="topics.title">トピック</h2>
+        <p class="section-lead" data-i18n="topics.lead">新機能や重要なお知らせを先に掲載します。</p>
+        <div class="topic-grid" id="topics-list" aria-live="polite"></div>
+      </section>
+
+      <section id="features" class="section wrap">
+        <h2 data-i18n="features.title">主な機能</h2>
+        <p class="section-lead" data-i18n="features.lead">ライブ演奏から DAW 制作まで。MGP-2 のコア機能をご紹介します。</p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3 data-i18n="features.amp.title">3 つのアンプモード</h3>
+            <p data-i18n="features.amp.body">Solid State、Tube、NAM の 3 モードをご用意しています。NAM モードでは NAM A2 対応の .nam を読み込み、デュアル NAM スロットと IR キャビネットも組み合わせてご利用いただけます（STANDARD版のみ）。</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="features.eq.title">フル EQ</h3>
+            <p data-i18n="features.eq.body">Bass / Mid / Treble に加え、周波数プリセットと Pre / Post ルーティングを備えています。アンプの前後で、音色を丁寧に整えていただけます。</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="features.chorus.title">コーラス &amp; ステレオ</h3>
+            <p data-i18n="features.chorus.body">Solid State 向けコーラス、Pre-emphasis、マイクシミュレーション、ステレオ Width により、ステージから制作まで幅広いサウンドメイキングをサポートします。</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="features.presets.title">プリセット</h3>
+            <p data-i18n="features.presets.body">お気に入りのトーンをプリセットとして保存し、いつでも呼び出せます。ライブでもスタジオでも、スムーズに切り替えていただけます。</p>
+          </article>
+          <article class="feature-card highlight">
+            <h3 data-i18n="features.toneMatch.title">AI Tone Matching</h3>
+            <p data-i18n="features.toneMatch.body">参照用の .nam ファイルをもとに、EQ や Pre-emphasis などコントロールの初期値をご提案します。解析はオフラインかつ端末内で完結し、STANDARD版のみご利用いただけます。</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="features.onDevice.title">端末内で完結</h3>
+            <p data-i18n="features.onDevice.body">音声処理も Tone Match 解析も、すべてお使いのデバイス上で実行されます。音声がサーバーに送信されることはありません。iPhone から Mac まで、同一のアプリでご利用いただけます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="chain" class="section wrap">
+        <h2 data-i18n="chain.title">シグナルチェーン</h2>
+        <p class="section-lead" data-i18n="chain.lead">ギター入力からスピーカー／トラック出力まで、ひとつのアプリで信号処理が完結します。iPhone・iPad・Mac で同じシグナルチェーンをご利用いただけます。</p>
+        <div id="chain-flow" class="chain-flow" data-i18n-aria="chain.flowAria" aria-label="シグナルチェーンの処理順序"></div>
+      </section>
+
+      <section id="amp" class="section section-alt">
+        <div class="wrap">
+          <h2 data-i18n="amp.title">アンプセクション</h2>
+          <div class="amp-showcase">
+            <figure class="media-slot media-slot--amp" data-asset-file="amp-panel.png">
+              <figcaption class="media-slot-empty">
+                <span class="media-slot-title" data-i18n="amp.panelTitle">アンプパネル</span>
+                <span class="media-slot-file" data-i18n="assets.ampPanel">amp-panel.png</span>
+                <span class="media-slot-hint" data-i18n="amp.panelHint">理想 2100×900px · 21:9 · Amplifire 部分のクローズアップ</span>
+              </figcaption>
+            </figure>
+            <div class="amp-grid">
+              <div class="amp-card">
+                <figure class="media-slot media-slot--thumb" data-asset-file="amp-solid-state.png">
+                  <figcaption class="media-slot-empty">
+                    <span class="media-slot-title">SS</span>
+                    <span class="media-slot-file media-slot-file--compact" data-i18n="assets.ampSolidState">amp-solid-state.png</span>
+                    <span class="media-slot-hint media-slot-hint--compact" data-i18n="amp.ss.hint">理想 800×500px · 16:10</span>
+                  </figcaption>
+                </figure>
+                <h3 data-i18n="amp.ss.title">Solid State</h3>
+                <p data-i18n="amp.ss.body">日本が誇るソリッドステートのコンボアンプをイメージした音色です。クリーン〜クランチ寄りで、専用コーラスも内蔵しています。</p>
+              </div>
+              <div class="amp-card">
+                <figure class="media-slot media-slot--thumb" data-asset-file="amp-tube.png">
+                  <figcaption class="media-slot-empty">
+                    <span class="media-slot-title">Tube</span>
+                    <span class="media-slot-file media-slot-file--compact" data-i18n="assets.ampTube">amp-tube.png</span>
+                    <span class="media-slot-hint media-slot-hint--compact" data-i18n="amp.tube.hint">理想 800×500px · 16:10</span>
+                  </figcaption>
+                </figure>
+                <h3 data-i18n="amp.tube.title">Tube</h3>
+                <p data-i18n="amp.tube.body">プリ段の非対称歪み（Asym）に加え、パワーアンプの Resonance・Presence、Sag など、真空管アンプ特有の挙動を再現します。太く表情豊かなドライブをお楽しみいただけます。</p>
+              </div>
+              <div class="amp-card">
+                <figure class="media-slot media-slot--thumb" data-asset-file="amp-nam.png">
+                  <figcaption class="media-slot-empty">
+                    <span class="media-slot-title">NAM</span>
+                    <span class="media-slot-file media-slot-file--compact" data-i18n="assets.ampNam">amp-nam.png</span>
+                    <span class="media-slot-hint media-slot-hint--compact" data-i18n="amp.nam.hint">理想 800×500px · 16:10</span>
+                  </figcaption>
+                </figure>
+                <h3 data-i18n="amp.nam.title">NAM</h3>
+                <p data-i18n="amp.nam.body">NAM A2 に完全対応。互換の .nam ファイルをプラグイン内で実行できます（STANDARD版のみ）。</p>
+              </div>
+            </div>
+          </div>
+          <p class="fine" data-i18n="amp.fine">Neural Amp Modeler Core（MIT License）を使用。アプリ内 Settings に表記あり。</p>
+        </div>
+      </section>
+
+      <section id="tone-match" class="section wrap">
+        <div class="split-block split-block--reverse">
+          <figure class="media-slot media-slot--feature" data-asset-file="tone-match.png">
+            <figcaption class="media-slot-empty">
+              <span class="media-slot-title" data-i18n="toneMatch.slotTitle">Tone Match</span>
+              <span class="media-slot-file" data-i18n="assets.toneMatch">tone-match.png</span>
+              <span class="media-slot-hint" data-i18n="toneMatch.slotHint">理想 1600×1200px · 4:3 · Tone Match シート or 結果画面</span>
+            </figcaption>
+          </figure>
+          <div class="split-copy">
+            <h2 data-i18n="toneMatch.title">AI Tone Matching</h2>
+            <p class="section-lead" data-i18n="toneMatch.lead">参照用の .nam ファイルをもとに、EQ・Pre-emphasis・Mic などコントロールの初期値をご提案します。解析はすべて端末内で行われ、オフラインでもご利用いただけます。</p>
+            <ul class="bullet">
+              <li data-i18n="toneMatch.b1">STANDARD版のみご利用いただけます</li>
+              <li data-i18n="toneMatch.b2">NAM スロットへの読み込みとは別の機能です</li>
+              <li data-i18n="toneMatch.b3">Solid State / Tube モードでご利用いただけます</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="standard" class="section section-alt">
+        <div class="wrap">
+          <h2 data-i18n="standard.title">エディション</h2>
+          <p class="section-lead" data-i18n="standard.lead">FREE 版でコアの音色をお試しいただき、必要に応じて STANDARD へアップグレードできます。どちらもユニバーサルアプリとして、iOS と macOS でご利用いただけます。</p>
+          <div class="edition-grid">
+            <article class="edition-card">
+              <figure class="media-slot media-slot--edition" data-asset-file="edition-free.png">
+                <figcaption class="media-slot-empty">
+                  <span class="media-slot-title" data-i18n="standard.freeUi">FREE UI</span>
+                  <span class="media-slot-file" data-i18n="assets.editionFree">edition-free.png</span>
+                  <span class="media-slot-hint" data-i18n="standard.freeUiHint">理想 1600×1000px · 16:10 · 制限付きコントロールの例</span>
+                </figcaption>
+              </figure>
+              <h3 data-i18n="standard.free.title">FREE</h3>
+              <ul>
+                <li data-i18n="standard.free.l1">Solid State / Tube で、コアのアンプ処理を無料でお試しいただけます</li>
+                <li data-i18n="standard.free.l2">一部パラメータにはレンジ制限があります（EQ・マイクシミュレーションなど）</li>
+                <li data-i18n="standard.free.l3">STANDARD へのアップグレードは、アプリ内 STORE から行えます（iOS・macOS 共通）</li>
+              </ul>
+            </article>
+            <article class="edition-card edition-featured">
+              <span class="badge" data-i18n="standard.badge">おすすめ</span>
+              <figure class="media-slot media-slot--edition" data-asset-file="edition-standard.png">
+                <figcaption class="media-slot-empty">
+                  <span class="media-slot-title" data-i18n="standard.stdUi">STANDARD UI</span>
+                  <span class="media-slot-file" data-i18n="assets.editionStandard">edition-standard.png</span>
+                  <span class="media-slot-hint" data-i18n="standard.stdUiHint">理想 1600×1000px · 16:10 · フル解放・STORE バッジ</span>
+                </figcaption>
+              </figure>
+              <h3 data-i18n="standard.std.title">STANDARD</h3>
+              <ul>
+                <li data-i18n="standard.std.l1">すべてのパラメータをフルレンジで操作できます</li>
+                <li data-i18n="standard.std.l2">NAM アンプモード（NAM A2 対応・デュアル NAM + IR）</li>
+                <li data-i18n="standard.std.l3">AI Tone Matching によるコントロール初期値のご提案</li>
+                <li data-i18n="standard.std.l4">月額サブスクリプションまたは買い切りで解放（iOS・macOS 共通）</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" class="section wrap cta-section">
+        <h2 data-i18n="download.title">入手方法</h2>
+        <p class="section-lead" data-i18n="download.lead">
+          App Store からダウンロードし、GarageBand・Logic Pro・MainStage などの AUv3 ホストに挿入して使用します。
+        </p>
+        <a
+          class="app-store-badge-link"
+          id="download-app-store-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="App Store で入手"
+        >
+          <img
+            id="download-app-store-badge"
+            src="assets/ja/app-store-badge.svg"
+            alt="App Store からダウンロード"
+            width="180"
+            height="60"
+            loading="eager"
+            decoding="async"
+          >
+        </a>
+        <p class="fine" data-i18n="download.fine">※ App Store URL・画像は未設定。コメントアウトの &lt;img&gt; を有効化して差し替え。</p>
+      </section>
+    </div>
+
+    <!-- ── 使い方 ── -->
+    <div id="panel-usage" class="tab-panel" data-tab-panel="usage" role="tabpanel" aria-labelledby="tab-usage" hidden>
+      <section class="section wrap prose-panel usage-panel">
+        <h1 data-i18n="usage.title">使い方</h1>
+        <p class="section-lead" data-i18n="usage.lead">ユニバーサルアプリとして、同じ購入で iPhone・iPad と Mac のどちらでもご利用いただけます。スタンドアロンですぐ演奏できるほか、AUv3 プラグインとして DAW にも挿入できます。</p>
+
+        <div id="usage-sections" class="step-list" aria-live="polite"></div>
+
+        <p class="panel-link">
+          <a class="btn btn-ghost" href="./support/en.html" data-i18n="usage.supportLink">詳しいサポート情報</a>
+        </p>
+      </section>
+    </div>
+
+    <!-- ── 記事（非公開） ──
+    <div id="panel-articles" class="tab-panel" data-tab-panel="articles" role="tabpanel" aria-labelledby="tab-articles" hidden>
+      <section class="section wrap articles-panel">
+        <header class="articles-header">
+          <h2 data-i18n="articles.title">記事</h2>
+          <p class="section-lead" data-i18n="articles.lead">アップデートや使い方のヒントを掲載します。</p>
+        </header>
+        <div class="articles-layout">
+          <div class="articles-main">
+            <div id="articles-list-view">
+              <div id="articles-feed" class="articles-feed" aria-live="polite"></div>
+              <nav id="articles-pagination" class="articles-pagination" hidden data-i18n-aria="articles.paginationAria" aria-label="記事ページ"></nav>
+            </div>
+            <div id="articles-detail-view" hidden>
+              <p class="articles-toolbar">
+                <button type="button" id="articles-back" class="btn btn-ghost articles-back" data-i18n="articles.back">一覧に戻る</button>
+              </p>
+              <article id="articles-detail" class="articles-prose info-card"></article>
+            </div>
+            <p id="articles-status" class="articles-status" hidden></p>
+          </div>
+          <aside id="articles-sidebar" class="articles-sidebar" aria-labelledby="articles-sidebar-heading">
+            <h3 id="articles-sidebar-heading" class="articles-sidebar__title" data-i18n="articles.sidebarTitle">一覧</h3>
+            <ul id="articles-sidebar-list" class="articles-sidebar-list"></ul>
+          </aside>
+        </div>
+      </section>
+    </div>
+    -->
+
+    <!-- ── 開発者（非公開） ──
+    <div id="panel-developer" class="tab-panel" data-tab-panel="developer" role="tabpanel" aria-labelledby="tab-developer" hidden>
+      <section class="section wrap prose-panel">
+        <h2 data-i18n="developer.title">開発者</h2>
+        <p class="section-lead" data-i18n="developer.lead">MGP-2 は Makk による AUv3 ギタープロセッサーです。</p>
+
+        <article class="info-card">
+          <h3 data-i18n="developer.about.title">アプリについて</h3>
+          <p data-i18n="developer.about.body">低レイテンシのライブ演奏と DAW 制作の両方を想定し、iPhone・iPad・Mac で同一の処理チェーンを提供します。音声処理と Tone Match 解析は端末内で完結し、サーバーへオーディオを送信しません。</p>
+        </article>
+
+        <article class="info-card">
+          <h3 data-i18n="developer.oss.title">オープンソース</h3>
+          <p data-i18n="developer.oss.body">NAM アンプモードは Neural Amp Modeler Core（MIT License）を利用しています。ライセンス表記はアプリ内 Settings を参照してください。</p>
+        </article>
+
+        <article class="info-card">
+          <h3 data-i18n="developer.contact.title">お問い合わせ</h3>
+          <p data-i18n="developer.contact.body">不具合報告・機能要望はメールで受け付けています。</p>
+          <p><a href="mailto:makkmgp@gmail.com">makkmgp@gmail.com</a></p>
+        </article>
+
+        <article class="info-card">
+          <h3 data-i18n="developer.legal.title">法務・サポート</h3>
+          <ul class="link-list">
+            <li><a href="./support/en.html" data-i18n="developer.legalSupport">サポートサイト</a></li>
+            <li><a href="./legal/privacy-policy-en-US.html" data-i18n="developer.legalPrivacy">プライバシーポリシー</a></li>
+            <li><a href="./legal/terms-of-service-en-US.html" data-i18n="developer.legalTerms">利用規約</a></li>
+            <li><a href="./legal/subscription-terms-en-US.html" data-i18n="developer.legalSub">サブスク規約</a></li>
+          </ul>
+        </article>
+      </section>
+    </div>
+    -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>MGP-2 Makk Guitar Processor</strong>
+        <p data-i18n="footer.copyright">&copy; Makk. All rights reserved.</p>
+      </div>
+      <nav data-i18n-aria="footer.aria" aria-label="フッターリンク">
+        <a href="./support/en.html" data-i18n="footer.support">サポート</a>
+        <a href="./legal/privacy-policy-en-US.html" data-i18n="footer.privacy">プライバシーポリシー</a>
+        <a href="./legal/terms-of-service-en-US.html" data-i18n="footer.terms">利用規約</a>
+        <a href="./legal/subscription-terms-en-US.html" data-i18n="footer.subscription">サブスク規約</a>
+        <a href="mailto:makkmgp@gmail.com">makkmgp@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" hidden data-i18n-aria="backToTop.label" aria-label="ページ上部へ戻る">
+    <svg class="back-to-top__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M12 5.2 5.8 11.4l1.4 1.4L11 8V19h2V8l3.8 4.8 1.4-1.4L12 5.2z"/>
+    </svg>
+    <span class="back-to-top__text" data-i18n="backToTop.label">ページ上部へ戻る</span>
+  </button>
+
+  <script src="content.js"></script>
+  <!-- <script src="blog.js"></script> -->
+  <script src="app.js"></script>
+</body>
+</html>
